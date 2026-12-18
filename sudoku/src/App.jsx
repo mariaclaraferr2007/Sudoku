@@ -1,10 +1,14 @@
 
 import './App.css'
+import Cell from './components/Cell'
 
 function App() {
 
   return (
-    <div>Sudoku</div>
+    <div>
+      <h1>Sudoku</h1>
+      <Cell/>
+    </div>
   )
 }
 
