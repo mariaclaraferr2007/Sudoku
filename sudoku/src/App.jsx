@@ -1,15 +1,16 @@
 
 import './App.css'
 import Board from './components/Board'
-import Cell from './components/Cell'
+import { puzzle, solution } from "./logic/puzzles";
 
 function App() {
-  const tabuleiro = Array(81).fill(0);
+  console.log("puzzle:", puzzle);
+  console.log("solução:", solution);
 
   return (
     <div className="p-6">
       <h1 className="text-4xl font-bold mb-4">Sudoku</h1>
-      <Board board={tabuleiro}/>
+      <Board board={puzzle}/>
     </div>
   )
 }
