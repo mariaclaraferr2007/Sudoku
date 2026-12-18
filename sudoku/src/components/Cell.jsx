@@ -7,7 +7,9 @@ function Cell(props){
     const bordaDireita = direitaGrossa ? "border-r-2" : "border-r";
     const bordaBaixo = baixoGrossa ? "border-b-2" : "border-b";
 
-    return <div className={`border-r border-b border-[#333] grid place-items-center text-xl sm:text-2xl font-semibold ${bordaDireita} ${bordaBaixo}`}>
+    const estiloTexto = given ? "text-slate-900 font-bold" : "text-blue-600 font-medium";
+
+    return <div className={`border-r border-b border-[#333] grid place-items-center text-xl sm:text-2xl ${bordaDireita} ${bordaBaixo} ${estiloTexto}`}>
         {value !== 0 && value}
     </div>
 }
