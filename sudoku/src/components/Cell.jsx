@@ -1,7 +1,5 @@
 function Cell(props){
-    const { index, value } = props;
-    const linha = Math.floor(index/9);
-    const coluna = index % 9;
+    const { index, value, linha, coluna } = props;
 
     const direitaGrossa = coluna % 3 === 2;
     const baixoGrossa = linha % 3 === 2;
