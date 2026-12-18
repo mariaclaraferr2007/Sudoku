@@ -1,4 +1,4 @@
-function Cell({index}){
+function Cell({index, value}){
     const linha = Math.floor(index/9);
     const coluna = index % 9;
 
@@ -9,7 +9,7 @@ function Cell({index}){
     const bordaBaixo = baixoGrossa ? "border-b-2" : "border-b";
 
     return <div className={`border-r border-b border-[#333] grid place-items-center text-xl sm:text-2xl font-semibold ${bordaDireita} ${bordaBaixo}`}>
-        5
+        {value !== 0 && value}
     </div>
 }
 
