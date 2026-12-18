@@ -1,4 +1,5 @@
-function Cell({index, value}){
+function Cell(props){
+    const { index, value } = props;
     const linha = Math.floor(index/9);
     const coluna = index % 9;
 
